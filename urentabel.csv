@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<style>
+table, th, td {
+  border:1px solid black;
+}
+</style>
+<body>
+
+<table style="width:100%">
+
+<table>
+
+<tr>
+<th>Naam</th>
+<th>Uren gewerkt</th>
+</tr>
+
+<tr>
+<th>Rosa de Bruin</th>
+<th>8</th>
+</tr>
+
+<tr>
+  <th>Wout Vullings</th>
+  <th>7</th>
+</tr>
+
+<tr>
+  <th>Giani Diaconescu</th>
+  <th>7,5</th>
+</tr>
+
+<tr>
+  <th>Dinand Scheepers</th>
+  <th>8</th>
+</tr>
+
+<tr>
+  <th>Quijahn Roijen</th>
+  <th>7,5</th>
+</tr>
+
+<tr>
+  <th>Mark Borysenko</th>
+  <th>8</th>
+</tr>
+
+</table>
